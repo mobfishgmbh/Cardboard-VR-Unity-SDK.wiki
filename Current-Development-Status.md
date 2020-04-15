@@ -6,4 +6,4 @@ https://youtu.be/Gq2pP37foDM
 
 As you can see, we've successfully created the cardboard vr view, and scan profile is possible to switch the view.
 
-There are still much to do, the source code is not well organized. but this is a great start for the development.
+There are still much to do, many technical issues are not yet solved, and the source code is not yet well organized. but this is a great start for the development.
