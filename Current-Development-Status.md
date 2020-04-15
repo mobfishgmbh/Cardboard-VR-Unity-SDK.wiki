@@ -1,6 +1,6 @@
 ###  Update 2020.04.15 version 0.1
 
-This is the current dev status. Build with Unity 2018.4.18, device is a iPhone.
+This is the current dev status. Build with Unity 2018.4.18, device is a iphone 11 pro.
 
 https://youtu.be/Gq2pP37foDM
 
