@@ -1,1 +1,1 @@
-- [Home](/)
+- [Home](https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/wiki/)
