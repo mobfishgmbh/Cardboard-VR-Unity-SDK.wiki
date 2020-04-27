@@ -17,7 +17,7 @@ VR Camera contains 3 cameras, left right eye cameras, and a post render camera w
 ## Unity Setup and Setting
 
 - Disable unity VR setting.
-- If you already uses Google's protocol buffer, you can remove Cardboard/Plugins/GoogleProtoBuf.dll, because a comflict may exist when two same dll exists.
+- If you already uses Google's protocol buffer, you can remove Cardboard/Plugins/GoogleProtoBuf.dll, because a conflict may exist when two same dll exists.
 
 ## Pre/Post Builds
 
