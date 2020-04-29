@@ -1,3 +1,11 @@
+###  Update 2020.04.29 version 0.3
+
+A lot has happened in source codes, not many changes are visible on screen. 
+
+* Image Rendering should now be correct, a new test scene will be added in upcoming version.
+* QR Code scanning now have a callback, you can register event in CardboardManager.
+* Main camera script is not split into multiple components, so that you can make changes easier.
+
 ###  Update 2020.04.21 version 0.2
 
 - Added Editor mockup, move mouse while holding left alt to move the camera.
