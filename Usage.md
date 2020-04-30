@@ -2,6 +2,12 @@ Last Update: 2020.04.29. Version 0.3
 
 This is still work in progress and all the usages are subjected to change.
 
+## Software Requirement
+
+Unity 2018.4 or later, Unity C# backend should be .Net Standard, corresponding SDKs needs to be installed on machine. 
+
+Visual Studio or Unity should be taking care of it.
+
 ## Prefab
 
 After setting up a scene, delete the default camera component or object, and simply drag and drop the following prefabs into the scene.  
