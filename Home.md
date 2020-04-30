@@ -1,3 +1,5 @@
 Welcome to the Cardboard-VR-Unity-SDK wiki!
 
-Nothing here.
+Check the list on the right side to find the information you want.
+
+If you need help or can't find you're looking for, you can create a ticket.
