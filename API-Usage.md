@@ -2,8 +2,6 @@ WIP for 0.5 Beta
 
 Everything you need is under `CardboardManager.cs`
 
-**``**  
-
 ## Properties:
 
 All properties are static, public get and private set.
@@ -17,6 +15,8 @@ True if a cardboard profile is currently available, false if not. It's true in m
 **`bool enableVRView`**  
 True if vr view is currently enabled. false if not.
 
+**`RenderTexture viewTextureLeft, viewTextureRight`**  
+`RenderTexture` for both eyes, it is set through method `SetRenderTexture`, and used in `CardboardPostCamera`. 
 
 ## Methods:
 
@@ -40,3 +40,14 @@ It can be used to get the `Pose` of camera. When parameter `withUpdate` is true,
 
 **`void SetRenderTexture(RenderTexture newLeft, RenderTexture newRight)`**  
 Set render texture so that camera eye textures can be used elsewhere. It shouldn't be called manually unless you have your own camera script. `renderTextureResetEvent` event will be triggered.
+
+## Events
+
+**`event Action deviceParamsChangeEvent`**  
+It'll be triggered in `RefreshParameters` method. The method will be triggered when qr code is scanned, or profile is changed.
+
+**`event Action renderTextureResetEvent`**  
+It'll be triggered in method `SetRenderTexture`, which will be called in `CardboardMainCamera`.
+
+**`event Action enableVRViewChangedEvent`**  
+It'll be triggered in method `SetVRViewEnable`.
