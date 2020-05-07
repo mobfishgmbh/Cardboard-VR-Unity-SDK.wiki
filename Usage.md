@@ -1,5 +1,5 @@
 Last Update: 2020.04.29. Version 0.3
-(Modified for version 0.4, WIP)
+(Modified for version 0.5 Beta, WIP)
 
 This is still work in progress and all the usages are subjected to change.
 
@@ -41,7 +41,7 @@ And it contains 4 different MonoBehaviours, each has individual purpose:
 - `SimulateHeadTransform` handles camera orientation in Editor. This script will be automatically enabled in Editor runtime (in `Awake()`). 
 - `CardboardPostCamera` is used to render distorted images on Screen.
 
-You can also create your own camera prefab (or camera rig), just make sure `CardboardMainCamera` and `CardboardPostCamera` is attached correctly.
+You can also create your own camera prefab (or camera rig), just make sure `CardboardMainCamera` and `CardboardPostCamera` is attached correctly, and their fields in Unity are correctly set.
 
 ### CardboardUIOverlay
 
@@ -49,10 +49,10 @@ This prefab is used to for displaying overlay. Unity UI System is used in this p
 
 This UI Overlay contains the following UI Elements:
 
-- QR Scan Button, click it to initiate qr code scanning process. On iOS, a native dialog pupop will show up and ask user to allow camera usage.
+- QR Scan Button, click it to initiate qr code scanning process, this button is hidden when it's not in vr mode. On iOS, a native dialog pupop will show up and ask user to allow camera usage.
 - Overlay Panel, it's used to notify user, which cardboard (vendor and model) he's using.
 - Continue Button on Overlay Panel. It closes this Overlay Panel.
-- Refresh Button. It was used to refresh the cardboard settings (DeviceParams), but now we have qr code callback, so this button is no longer needed.
+- Switch VR View Button, it's used to disable and enable vr view. 
 
 Except a QR code scan button, everything else is not necessary, you can do everything on your own, just make sure the script you write matches the script `CardboardUIOverlay.cs`. 
 
