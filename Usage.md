@@ -6,6 +6,7 @@ This is still work in progress and all the usages are subjected to change.
 ## How to use this package
 
 * Just download unitypackage and open it in your project.
+* Check the prefab section in this page. It explains how to integrate it into your scene
 * The unitypackage contains only the SDK itself. For demo usage, please clone this project and open in Unity.
 
 ## Software Requirement
