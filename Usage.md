@@ -1,12 +1,28 @@
 Last Update: 2020.04.29. Version 0.3
+(Modified for version 0.4, WIP)
 
 This is still work in progress and all the usages are subjected to change.
 
+## How to use this package
+
+* Just download unitypackage and open it in your project.
+* The unitypackage contains only the SDK itself. For demo usage, please clone this project and open in Unity.
+
 ## Software Requirement
 
-Unity 2018.4 or later, Unity C# backend should be .Net Standard, corresponding SDKs needs to be installed on machine. 
+- Unity 2018.4 or later. Previous 2018 version should also be supported, but they're not tested.
+- iOS is the only runtime platform supported. Android support will come at later date.
+- Graphic API is not relevant. Graphic API Metal on iOS is tested and it just works.
 
-Visual Studio or Unity should be taking care of it.
+## Unity Setup and Setting
+
+- Disable unity VR setting.
+- Scripting Runtime Version: .NET 4.x Equivalent
+- API Compatibility Level: .NET Standard 2.0
+- Scripting Backend: IL2CPP (Other should also work, but both Android and iOS store release now requires il2cpp for multple reasons.)
+- If you already uses Google's protocol buffer, you can remove Cardboard/Plugins/GoogleProtoBuf.dll, because a conflict may exist when two same dll exists.
+- "Camera Usage Description" in "Settings for iOS" must be set in order to pass iOS requirement. Camera will be used to scan cardboard profile qr code.
+
 
 ## Prefab
 
@@ -40,11 +56,6 @@ This UI Overlay contains the following UI Elements:
 
 Except a QR code scan button, everything else is not necessary, you can do everything on your own, just make sure the script you write matches the script `CardboardUIOverlay.cs`. 
 
-## Unity Setup and Setting
-
-- Disable unity VR setting.
-- If you already uses Google's protocol buffer, you can remove Cardboard/Plugins/GoogleProtoBuf.dll, because a conflict may exist when two same dll exists.
-- "Camera Usage Description" in "Settings for iOS" must be set in order to pass iOS requirement. Camera will be used to scan cardboard profile qr code.
 
 ## Pre/Post Builds
 
