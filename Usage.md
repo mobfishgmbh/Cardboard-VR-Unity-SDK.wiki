@@ -20,7 +20,7 @@ The plugin is still in Beta, and all the usages are subjected to change.
 - Scripting Runtime Version: .NET 4.x Equivalent
 - API Compatibility Level: .NET Standard 2.0
 - Scripting Backend: IL2CPP (Other should also work, but both Android and iOS store release now requires il2cpp for multple reasons.)
-- If you already uses Google's protocol buffer, you can remove Cardboard/Plugins/GoogleProtoBuf.dll, because a conflict may exist when two same dll exists.
+- If you already uses Google's protocol buffer in your project, you can remove Cardboard/Plugins/GoogleProtoBuf.dll, because a conflict may exist when two same dll exists.
 - "Camera Usage Description" in "Settings for iOS" must be set in order to pass iOS requirement. Camera will be used to scan cardboard profile qr code.
 
 
