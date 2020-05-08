@@ -59,4 +59,4 @@ Except a QR code scan button, everything else is not necessary, you can do every
 
 ## Pre/Post Builds
 
-- This project on iOS requires bitcodes disabled. So post process build script is necessary. Simply add a class (wihout MonoBehaviour) and implement the interface `IPostprocessBuildWithReport`, and in method `OnPostprocessBuild`, call `CardboardEditorHelper.PostProcessXCode`. This demo project already include this class, but once we have unitypackage we won't implement this automatically. 
+- This project on iOS requires bitcodes disabled. So post process build script is necessary. Simply add a class (wihout MonoBehaviour) and implement the interface `IPostprocessBuildWithReport`, and in method `OnPostprocessBuild`, call `CardboardEditorHelper.PostProcessXCode`. This demo project already include this class, but it's not included in unitypackage. You have to define your own `IPostprocessBuildWithReport`. 
