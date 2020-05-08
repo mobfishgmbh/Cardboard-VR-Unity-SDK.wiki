@@ -2,6 +2,8 @@
 
 This is the release of Beta Version 0.5.
 
+Here is a short video about current status: https://youtu.be/b64xgFuY7Vw
+
 It's not a pre-release, because it's relatively stable to use. But this plugin is still in Beta status.
 
 - Many refactoring, bug fix.
