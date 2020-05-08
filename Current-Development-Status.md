@@ -1,3 +1,15 @@
+###  Update 2020.05.08 version 0.5
+
+This is the release of Beta Version 0.5.
+
+It's not a pre-release, because it's relatively stable to use. But this plugin is still in Beta status.
+
+- Many refactoring, bug fix.
+- Set cardboard profile through script.
+- Switch VR and no-VR (magic window).
+- Add Cardboard Room from Cardboard SDK as a scene.
+- Documentation improvement.
+
 ###  Update 2020.04.29 version 0.3
 
 A lot has happened in source codes, not many changes are visible on screen. 
