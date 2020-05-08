@@ -1,7 +1,6 @@
-Last Update: 2020.04.29. Version 0.3
-(Modified for version 0.5 Beta, WIP)
+Last Update: 2020.05.08. Version 0.5
 
-This is still work in progress and all the usages are subjected to change.
+The plugin is still in Beta, and all the usages are subjected to change.
 
 ## How to use this package
 
