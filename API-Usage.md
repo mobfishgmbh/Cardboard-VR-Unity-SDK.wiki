@@ -1,4 +1,6 @@
-WIP for 0.5 Beta
+Last Update: 2020.05.08. Version 0.5
+
+The plugin is still in Beta, and all the usages are subjected to change.
 
 Everything you need is under `CardboardManager.cs`
 
