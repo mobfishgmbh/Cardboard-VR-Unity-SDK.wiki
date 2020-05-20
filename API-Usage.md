@@ -1,4 +1,4 @@
-Last Update: 2020.05.08. Version 0.5
+Last Update: 2020.05.20. Version 0.6
 
 The plugin is still in Beta, and all the usages are subjected to change.
 
@@ -53,3 +53,9 @@ It'll be triggered in method `SetRenderTexture`, which will be called in `Cardbo
 
 **`event Action enableVRViewChangedEvent`**  
 It'll be triggered in method `SetVRViewEnable`.
+
+## Other Methods
+
+**`CardboardHeadTracker.RecenterCamera(bool HorizontalOnly = true)`**
+(This method should be also included in CardboardManager, will be included in next version.)  
+Recenter cardboard camera. If `HorizontalOnly` is false, recenter will make camera with current rotation, look at the exact front. If `HorizontalOnly` is true, then it will only recenter horizontally, just like other VR does.
