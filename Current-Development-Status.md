@@ -1,3 +1,9 @@
+###  Update 2020.05.20 version 0.6
+
+Not much happened on our side. We added recenter feature, and makes UI better so that you can use it right away.
+
+In the same time, google has already released their official SDK. We're happy that they're finally released. But we won't abandon our project shortly, because we take a different approch and we're going to use this SDK in our main project. It may not have the best possible performance, but it has better compatibility. We support Metal and OpenGL ES 3.0 Graphic API, and we support Unity 2018.4.
+
 ###  Update 2020.05.08 version 0.5
 
 This is the release of Beta Version 0.5.
