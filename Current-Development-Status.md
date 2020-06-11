@@ -1,3 +1,13 @@
+###  Update 2020.06.11 version 0.7
+
+We're a little behind the schedule, a release candidate version should be released at this point, but due to some other issues we have to push release candidate to next time.
+
+This is still a beta release with following changes:
+
+* Update Cardboard SDK to 1.1.0
+* Bug fixes for Unity 2019
+* Add feature, to set cardboard profile only when camera scan has not yet been triggered.
+
 ###  Update 2020.05.20 version 0.6
 
 Not much happened on our side. We added recenter feature, and makes UI better so that you can use it right away.
