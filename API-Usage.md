@@ -1,4 +1,4 @@
-Last Update: 2020.05.20. Version 0.6
+Last Update: 2020.06.11. Version 0.7
 
 The plugin is still in Beta, and all the usages are subjected to change.
 
@@ -26,7 +26,11 @@ True if vr view is currently enabled. false if not.
 Initialize Cardboard. It enables cardboard head tracker, register qr code scan callback, and initialize cardboard profile.
 
 **`void SetCardboardProfile(string url)`**  
-It's used to set cardboard profile in script.
+**`void SetCardboardInitialProfile(string url)`**  
+These 2 methods can be used to set cardboard profile in script. The difference is, `SetCardboardProfile` will set cardboard profile directly without checking anything, and `SetCardboardInitialProfile` will check if user has initiated a camera scan.  
+If user has already initiated a camera scan, it will do nothing, otherwise, it will set profile. This value is saved in PlayerPrefs, so once user did a camera scan, this method will do nothing, ever.   
+This method is created to reimplement the old `gvr_set_default_viewer_profile` feature.   
+Note: if user skip the camera scan, it will still count as "camera scan initiated".
 
 **`void ScanQrCode()`**  
 It initialize scan qr code process. Event `deviceParamsChangeEvent` will be triggered when cardboard method is changed.
@@ -36,6 +40,9 @@ Refresh cardboard profile. You don't have to call this manually, because it'll b
 
 **`void SetVRViewEnable(bool shouldEnable)`**  
 It can be used to enable or disable vr view. `enableVRViewChangedEvent` event will be triggered. If you have custom camera script, you have to register this event manually to set correct behaviour.
+
+**`void RecenterCamera(bool HorizontalOnly = true)`**  
+Recenter cardboard camera. If `HorizontalOnly` is false, recenter will make camera with current rotation, look at the exact front. If `HorizontalOnly` is true, then it will only recenter horizontally, just like other VR does.
 
 **`Pose GetHeadPose(bool withUpdate = false)`**  
 It can be used to get the `Pose` of camera. When parameter `withUpdate` is true, then a manual `CardboardHeadTracker.UpdatePose()` will be called. This method only works on cardboard device, it won't return Editor mockup value.
@@ -53,9 +60,3 @@ It'll be triggered in method `SetRenderTexture`, which will be called in `Cardbo
 
 **`event Action enableVRViewChangedEvent`**  
 It'll be triggered in method `SetVRViewEnable`.
-
-## Other Methods
-
-**`CardboardHeadTracker.RecenterCamera(bool HorizontalOnly = true)`**
-(This method should be also included in CardboardManager, will be included in next version.)  
-Recenter cardboard camera. If `HorizontalOnly` is false, recenter will make camera with current rotation, look at the exact front. If `HorizontalOnly` is true, then it will only recenter horizontally, just like other VR does.
