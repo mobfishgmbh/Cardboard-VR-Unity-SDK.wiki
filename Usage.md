@@ -1,4 +1,4 @@
-Last Update: 2020.05.08. Version 0.5
+Last Update: 2020.06.16. Version 0.7
 
 The plugin is still in Beta, and all the usages are subjected to change.
 
@@ -17,6 +17,7 @@ The plugin is still in Beta, and all the usages are subjected to change.
 ## Unity Setup and Setting
 
 - Disable unity VR setting.
+- Set Default Orientation to "Landscape Left"
 - Scripting Runtime Version: .NET 4.x Equivalent
 - API Compatibility Level: .NET Standard 2.0
 - Scripting Backend: IL2CPP (Other should also work, but both Android and iOS store release now requires il2cpp for multple reasons.)
@@ -59,4 +60,8 @@ Except a QR code scan button, everything else is not necessary, you can do every
 
 ## Pre/Post Builds
 
-- This project on iOS requires bitcodes disabled. So post process build script is necessary. Simply add a class (wihout MonoBehaviour) and implement the interface `IPostprocessBuildWithReport`, and in method `OnPostprocessBuild`, call `CardboardEditorHelper.PostProcessXCode`. This demo project already include this class, but it's not included in unitypackage. You have to define your own `IPostprocessBuildWithReport`. 
+- This project on iOS requires "bitcode" disabled in xcode build settings, there are 2 ways to do this.
+  - Manually modify "enable bitcode" in xcode build setting, after build to XCode Project.
+  - Use "Post Process" build script.
+    - If you're using the project with demo, you don't have to do anything, because it contains the script with `IPostprocessBuildWithReport`. File location is here: https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/blob/master/Assets/Demo/Editor/DemoBuildProcessor.cs
+    - If you're using this SDK without demo, simply add a class (without MonoBehaviour) and implement the interface `IPostprocessBuildWithReport`, and in method `OnPostprocessBuild`, call `CardboardEditorHelper.PostProcessXCode`. You can check the implementation in the file above.
