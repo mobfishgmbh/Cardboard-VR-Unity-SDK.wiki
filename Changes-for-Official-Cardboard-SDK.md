@@ -1,4 +1,10 @@
-## QR Callback
+## Fork
+
+https://github.com/mobfishgmbh/cardboard
+
+This fork is created to deal with a lot of Android platform issues. The changes from iOS below will also be applied to this fork in the future.
+
+## iOS QR Callback
 
 Related Issue: https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/issues/18
 
