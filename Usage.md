@@ -1,4 +1,4 @@
-Last Update: 2020.06.16. Version 0.7
+Last Update: 2020.06.28. Version 0.7 (Add Android which is not yet available)
 
 The plugin is still in Beta, and all the usages are subjected to change.
 
@@ -11,7 +11,7 @@ The plugin is still in Beta, and all the usages are subjected to change.
 ## Software Requirement
 
 - Unity 2018.4 or later. Previous 2018 version should also be supported, but they're not tested.
-- iOS is the only runtime platform supported. Android support will come at later date.
+- iOS is the only runtime platform supported. Android support will be published soon.
 - Graphic API is not relevant. Graphic API Metal on iOS is tested and it just works.
 
 ## Unity Setup and Setting
@@ -22,7 +22,19 @@ The plugin is still in Beta, and all the usages are subjected to change.
 - API Compatibility Level: .NET Standard 2.0
 - Scripting Backend: IL2CPP (Other should also work, but both Android and iOS store release now requires il2cpp for multiple reasons.)
 - If you already uses Google's protocol buffer in your project, you can remove Cardboard/Plugins/GoogleProtoBuf.dll, because a conflict may exist when two same dll exists.
+
+### Additional Settings for iOS
+
 - "Camera Usage Description" in "Settings for iOS" must be set in order to pass iOS requirement. Camera will be used to scan cardboard profile qr code.
+
+### Additional Settings for Android
+
+- Custom gradle files must be created, and following packages must be added to dependencies:    
+(you can check the file "[projectroot]\Assets\Plugins\Android\mainTemplate.gradle" for more details)
+  - implementation 'com.android.support:appcompat-v7:28.0.0' 
+  - implementation 'com.android.support:support-compat:28.0.0' 
+  - implementation 'com.google.android.gms:play-services-vision:15.0.2' 
+  - implementation 'com.google.protobuf:protobuf-lite:3.0.0' 
 
 
 ## Prefab
