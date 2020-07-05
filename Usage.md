@@ -1,4 +1,4 @@
-Last Update: 2020.06.28. Version 0.7 (Add Android which is not yet available)
+Last Update: 2020.07.05 Version 0.8
 
 The plugin is still in Beta, and all the usages are subjected to change.
 
@@ -31,6 +31,7 @@ The plugin is still in Beta, and all the usages are subjected to change.
 
 - Custom gradle files must be created, and following packages must be added to dependencies:    
 (you can check the file "[projectroot]\Assets\Plugins\Android\mainTemplate.gradle" for more details)
+(If you already have related compiled aar or jar files, add or remove these lines accordingly. It might have some conflict.)
   - implementation 'com.android.support:appcompat-v7:28.0.0' 
   - implementation 'com.android.support:support-compat:28.0.0' 
   - implementation 'com.google.android.gms:play-services-vision:15.0.2' 
