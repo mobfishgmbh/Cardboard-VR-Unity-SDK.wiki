@@ -3,6 +3,7 @@
 1. Download/Clone the Fork from official Google Cardboard SDK   
     - https://github.com/mobfishgmbh/cardboard 
     - git clone https://github.com/mobfishgmbh/cardboard.git
+    - Check out the branch `mobfish-dev`
 2. Open this project in IntelliJ Idea. 
     - You can choose "build.gradle" file which is in the root folder. Then click "Open as Project".    
 ![image](https://user-images.githubusercontent.com/15671368/85945648-809be500-b93f-11ea-8fcf-1f39c78da973.png)
