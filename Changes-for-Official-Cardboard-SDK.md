@@ -2,11 +2,17 @@
 
 https://github.com/mobfishgmbh/cardboard
 
-This fork is created to deal with a lot of Android platform issues. The changes from iOS below will also be applied to this fork in the future.
+This fork is created to deal with a lot of Android platform issues. It contains changes for both Android and iOS.
 
-## iOS QR Callback
+## Changes for iOS
 
-Related Issue: https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/issues/18
+- Add iOS QR Code scan callback.
+  - Related Issue: https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/issues/18
 
-File modified in SDK: /cardboard/sdk/qrcode/ios/qr_code.mm - line 42  
-[qr_code.mm.zip](https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/files/4528578/qr_code.mm.zip)
+## Changes for Android
+
+- Related issue: https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/issues/3
+- Changed manifest for sdk
+- Fix QR Code Scan issue (invalid qr code)
+- Change qr code save folder to internal app data folder
+- Change target SDK to API 29
