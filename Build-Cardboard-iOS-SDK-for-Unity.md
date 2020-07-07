@@ -1,5 +1,7 @@
 ### Steps to build "libsdk.a" - iOS native Cardboard plugin for Unity3D:
 
+Note: This tutorial is based on XCode 11.5
+
 1. Download/Clone the Fork from official Google Cardboard SDK   
     - https://github.com/mobfishgmbh/cardboard 
     - git clone https://github.com/mobfishgmbh/cardboard.git
