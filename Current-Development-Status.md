@@ -1,3 +1,12 @@
+###  Update 2020.07.07 version 0.8
+
+This Cardboard SDK is just went into production in our main project, for iOS platform. But in this update, we added Android support.
+
+Release Note an be found in release page of this repository.
+
+Also, we created a fork of official cardboard sdk, location here: https://github.com/mobfishgmbh/cardboard.  
+We create this fork in order to track all the fixes and changes.
+
 ###  Update 2020.06.11 version 0.7
 
 We're a little behind the schedule, a release candidate version should be released at this point, but due to some other issues we have to push release candidate to next time.
