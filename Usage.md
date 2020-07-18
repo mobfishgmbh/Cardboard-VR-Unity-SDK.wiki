@@ -1,22 +1,24 @@
-Last Update: 2020.07.05 Version 0.8
+Last Update: 2020.07.18 Version 0.8 (Prepare for 1.0)
 
-The plugin is still in Beta, and all the usages are subjected to change.
+The plugin is in Release Candidate, and it can be use in production in my perspecitve. API won't change much in future.
 
 ## How to use this package
 
 * Just download unitypackage and open it in your project.
 * Check the prefab section in this page. It explains how to integrate it into your scene
 * The unitypackage contains only the SDK itself. For demo usage, please clone this project and open in Unity.
+* If you cloned this project, be advised that this project is created using Unity 2018. If you intend to clone it for Unity 2019, many things have to change. I'll write another instruction for Unity Upgrade notice.
 
 ## Software Requirement
 
 - Unity 2018.4 or later. Previous 2018 version should also be supported, but they're not tested.
 - iOS is the only runtime platform supported. Android support will be published soon.
-- Graphic API is not relevant. Graphic API Metal on iOS is tested and it just works.
+- Graphic API is not relevant. Graphic API Metal on iOS and Vulcan on Andoroid are tested and it just works.
+- Both InputSystem and Legacy input will be supported, and Scriptable Rendering Pipeline will be supported in 1.0.
 
 ## Unity Setup and Setting
 
-- Disable unity VR setting.
+- Disable unity VR setting, and in Unity 2019, disable any loader and disable "initiate at startup" if you use Unity XR Management System.
 - Set Default Orientation to "Landscape Left"
 - Scripting Runtime Version: .NET 4.x Equivalent
 - API Compatibility Level: .NET Standard 2.0
