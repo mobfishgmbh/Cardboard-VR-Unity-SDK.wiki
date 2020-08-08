@@ -14,7 +14,7 @@ The plugin is released, and it can be use in production.
 
 - Unity 2018.4 or later. Previous 2018 version should also be supported, but they're not tested.
 - Support both Android and iOS.
-- Graphic API is not relevant. Graphic API Metal on iOS and Vulcan on Andoroid are tested and it just works.
+- Graphic API is not relevant. Graphic API Metal on iOS and Vulkan on Andoroid are tested and it just works.
 - Default Rendering Pipeline and Scriptable Rendering Pipeline (URP, HDRP) are supported.
 
 ## Unity Setup and Setting
