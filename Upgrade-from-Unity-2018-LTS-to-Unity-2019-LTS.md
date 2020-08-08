@@ -5,7 +5,7 @@ If you clone this project in Unity 2019, this instruction is important.
 - Android NDK suitable for Unity 2019.4
   - Windows: https://dl.google.com/android/repository/android-ndk-r19-windows-x86_64.zip
   - Version: r19, 19.0.5232133
-- Gradle needs to be updated. It happens automatically before android build.
+- Gradle file needs to be updated. It happens automatically before android build.
 
 ## Scriptable Pipeline
 
