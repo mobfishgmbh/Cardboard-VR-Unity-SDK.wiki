@@ -8,6 +8,3 @@
 - Build Cardboard SDK for Unity
   * [iOS](https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/wiki/Build-Cardboard-iOS-SDK-for-Unity)
   * [Android](https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/wiki/Build-Cardboard-Android-SDK-for-Unity)
-- DraftNotes
-  * [Unity XR API Mapping](https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/wiki/Unity-XR-API-Mapping)
-  * [Old Cardboard Analysis](https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/wiki/Some-Analysis-from-old-Cardboard-SDK)
