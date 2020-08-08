@@ -1,3 +1,7 @@
+###  Update 2020.08.08 version 1.0
+
+This is the 1.0 stable release, with Android support and SRP support.
+
 ###  Update 2020.07.07 version 0.8
 
 This Cardboard SDK is just went into production in our main project, for iOS platform. But in this update, we added Android support.
