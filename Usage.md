@@ -1,20 +1,21 @@
-Last Update: 2020.07.18 Version 0.8 (Prepare for 1.0)
+Last Update: 2020.08.08 Version 1.0
 
-The plugin is in Release Candidate, and it can be use in production in my perspecitve. API won't change much in future.
+The plugin is released, and it can be use in production.
 
 ## How to use this package
 
 * Just download unitypackage and open it in your project.
 * Check the prefab section in this page. It explains how to integrate it into your scene
 * The unitypackage contains only the SDK itself. For demo usage, please clone this project and open in Unity.
-* If you cloned this project, be advised that this project is created using Unity 2018. If you intend to clone it for Unity 2019, many things have to change. I'll write another instruction for Unity Upgrade notice.
+* If you cloned this project, be advised that this project is created using Unity 2018. If you intend to clone it for Unity 2019, many things have to change. Details are in this link: 
+  - https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/wiki/Upgrade-from-Unity-2018-LTS-to-Unity-2019-LTS
 
 ## Software Requirement
 
 - Unity 2018.4 or later. Previous 2018 version should also be supported, but they're not tested.
-- iOS is the only runtime platform supported. Android support will be published soon.
+- Support both Android and iOS.
 - Graphic API is not relevant. Graphic API Metal on iOS and Vulcan on Andoroid are tested and it just works.
-- Both InputSystem and Legacy input will be supported, and Scriptable Rendering Pipeline will be supported in 1.0.
+- Default Rendering Pipeline and Scriptable Rendering Pipeline (URP, HDRP) are supported.
 
 ## Unity Setup and Setting
 
@@ -50,7 +51,7 @@ After setting up a scene, delete the default camera component or object, and sim
 
 CardboardCamera prefab contains 2 GameObject Groups:  
 - VR Camera
-- Normal Camera without VR (still in development)
+- Normal Camera without VR
 And it contains 4 different MonoBehaviours, each has individual purpose:
 - `CardboardMainCamera` handles everything with eye camera and no-vr camera (still in dev).
 - `CardboardHeadTransform` handles camera orientation on mobile device. This script will be disabled automatically in Editor runtime (in `Awake()`). 
@@ -70,8 +71,7 @@ This UI Overlay contains the following UI Elements:
 - Continue Button on Overlay Panel. It closes this Overlay Panel.
 - Switch VR View Button, it's used to disable and enable vr view. 
 
-Except a QR code scan button, everything else is not necessary, you can do everything on your own, just make sure the script you write matches the script `CardboardUIOverlay.cs`. 
-
+Except a QR code scan button, everything else is not necessary, you can do everything on your own.
 
 ## Pre/Post Builds
 
@@ -79,4 +79,4 @@ Except a QR code scan button, everything else is not necessary, you can do every
   - Manually turn off "enable bitcode" in xcode build setting, after build to XCode Project.
   - Use "Post Process" build script.
     - If you're using the project with demo, you don't have to do anything, because it contains the script with `IPostprocessBuildWithReport`. File location is here: https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/blob/master/Assets/Demo/Editor/DemoBuildProcessor.cs
-    - If you're using this SDK without demo, simply add a class (without MonoBehaviour) and implement the interface `IPostprocessBuildWithReport`, and in method `OnPostprocessBuild`, call `CardboardEditorHelper.PostProcessXCode`. You can check the implementation in the file above.
+    - If you're using this SDK without demo, simply add a class (without MonoBehaviour) and implement the interface `IPostprocessBuildWithReport`, and in method `OnPostprocessBuild`, call `CardboardEditorHelper.PostProcessXCode`. You can check the implementation in this file: https://github.com/mobfishgmbh/Cardboard-VR-Unity-SDK/blob/master/Assets/Cardboard/Editor/CardboardEditorHelper.cs.
