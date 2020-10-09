@@ -37,12 +37,15 @@ The plugin is released, and it can be use in production. Page is updated after r
 ### Additional Settings for Android
 
 - Custom gradle files must be created, and following packages must be added to dependencies:    
+
 ```
   implementation 'com.android.support:appcompat-v7:28.0.0' 
   implementation 'com.android.support:support-compat:28.0.0' 
   implementation 'com.google.android.gms:play-services-vision:15.0.2' 
   implementation 'com.google.protobuf:protobuf-lite:3.0.0' 
 ```
+
+- About these dependencies
   - you can check the file "[projectroot]\Assets\Plugins\Android\mainTemplate.gradle" for more details
   - **If you already included compiled aar or jar files in your project, add or remove these lines accordingly. It will have some conflict.**
   - **If you use any other Packages like Google Firebase, or Facebook SDK, you should double or triple check if these packages are included in your Unity project**. You can either remove these lines in the gradle file, or delete these files in your other SDK.
