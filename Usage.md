@@ -1,6 +1,6 @@
-Last Update: 2020.08.08 Version 1.0
+Last Update: 2020.10.09 Version 1.0
 
-The plugin is released, and it can be use in production.
+The plugin is released, and it can be use in production. Page is updated after release due to some issues.
 
 ## How to use this package
 
@@ -19,7 +19,9 @@ The plugin is released, and it can be use in production.
 
 ## Unity Setup and Setting
 
-- Disable unity VR setting, and in Unity 2019, disable any loader and disable "initiate at startup" if you use Unity XR Management System.
+- Disable Unity VR setting, because this package doesn't rely on any Unity VR Settings
+  - In Unity 2019 or older, disable "Virtual Reality Supported" in Project Settings -> Player -> XR Settings (or VR Settings).
+  - In Unity 2019 or later, disable any loader and disable "initiate at startup" if you use Unity XR Management System.
 - Set Default Orientation to "Landscape Left"
 - Scripting Runtime Version: .NET 4.x Equivalent
 - API Compatibility Level: .NET Standard 2.0
@@ -29,16 +31,20 @@ The plugin is released, and it can be use in production.
 ### Additional Settings for iOS
 
 - "Camera Usage Description" in "Settings for iOS" must be set in order to pass iOS requirement. Camera will be used to scan cardboard profile qr code.
+- If you're using Unity 2020 or later, `OpenGLES` is no longer included in "Default frameworks" in "plugin import settings -> Platform Settings". So, in Unity, project tab, locate the libsdk (libsdk.a) file in "Assets -> Cardboard -> Plugins -> iOS", in Inspector, you should check "OpenGLES" in Framework dependencies. Even the your project doesn't use metal, this library still have link to native opengl functions, exclude this will throw exception during build.
 
 ### Additional Settings for Android
 
 - Custom gradle files must be created, and following packages must be added to dependencies:    
-(you can check the file "[projectroot]\Assets\Plugins\Android\mainTemplate.gradle" for more details)
-(If you already have related compiled aar or jar files, add or remove these lines accordingly. It might have some conflict.)
-  - implementation 'com.android.support:appcompat-v7:28.0.0' 
-  - implementation 'com.android.support:support-compat:28.0.0' 
-  - implementation 'com.google.android.gms:play-services-vision:15.0.2' 
-  - implementation 'com.google.protobuf:protobuf-lite:3.0.0' 
+```
+  implementation 'com.android.support:appcompat-v7:28.0.0' 
+  implementation 'com.android.support:support-compat:28.0.0' 
+  implementation 'com.google.android.gms:play-services-vision:15.0.2' 
+  implementation 'com.google.protobuf:protobuf-lite:3.0.0' 
+```
+  - you can check the file "[projectroot]\Assets\Plugins\Android\mainTemplate.gradle" for more details
+  - **If you already included compiled aar or jar files in your project, add or remove these lines accordingly. It will have some conflict.**
+  - **If you use any other Packages like Google Firebase, or Facebook SDK, you should double or triple check if these packages are included in your Unity project**. You can either remove these lines in the gradle file, or delete these files in your other SDK.
 
 
 ## Prefab
