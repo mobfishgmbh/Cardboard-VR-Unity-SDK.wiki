@@ -32,7 +32,7 @@ The plugin is released, and it can be use in production. Page is updated after r
 ### Additional Settings for iOS
 
 - "Camera Usage Description" in "Settings for iOS" must be set in order to pass iOS requirement. Camera will be used to scan cardboard profile qr code.
-- If you're using Unity 2020 or later, `OpenGLES` is no longer included in "Default frameworks" in "plugin import settings -> Platform Settings". So, in Unity, project tab, locate the libsdk (libsdk.a) file in "Assets -> Cardboard -> Plugins -> iOS", in Inspector, you should check "OpenGLES" in Framework dependencies. Even the your project doesn't use metal, this library still have link to native opengl functions, exclude this will throw exception during build.
+- If you're using Unity 2020 or later, `OpenGLES` is no longer included in "Default frameworks" in "plugin import settings -> Platform Settings". So, in Unity, project tab, locate the libsdk (libsdk.a) file in "Assets -> Cardboard -> Plugins -> iOS", in Inspector, you should check "OpenGLES" in Framework dependencies. Even the your project uses Metal API, this library still have link to native opengl functions. If "OpenGLES" is not included this will throw exception during ios build in XCode.
 
 ### Additional Settings for Android
 
