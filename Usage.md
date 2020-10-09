@@ -5,6 +5,7 @@ The plugin is released, and it can be use in production. Page is updated after r
 ## How to use this package
 
 * Just download unitypackage and open it in your project.
+* If you have legacy Google Cardboard related SDKs or files in your project, you should delete them. They'll cause issues in newer development environment.
 * Check the prefab section in this page. It explains how to integrate it into your scene
 * The unitypackage contains only the SDK itself. For demo usage, please clone this project and open in Unity.
 * If you cloned this project, be advised that this project is created using Unity 2018. If you intend to clone it for Unity 2019, many things have to change. Details are in this link: 
